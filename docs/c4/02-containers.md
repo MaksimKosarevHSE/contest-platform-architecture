@@ -61,6 +61,6 @@ NGINX направляет `auth.contest.example` в Auth. На `app.contest.exa
 | Submission | Исходники, отправка заданий и приём вердиктов. |
 | Judging Service | Проверка кода в песочнице. Получает задания и отправляет результаты через RabbitMQ. |
 
-Judging Service развёртывается как Deployment в Kubernetes. В каждом pod’е сервис читает RabbitMQ, передаёт задания в свой пул и публикует полученные вердикты. Устройство среды проверки
+Judging Service развёртывается как Deployment в Kubernetes. В каждом pod’е сервис читает RabbitMQ, передаёт задания в свой пул и публикует полученные вердикты. [Устройство среды проверки](../adr/007-sandbox.md#решение)
 
 [Границы сервисов](../adr/001-service-boundaries.md), [данные и кэши](../data.md)
